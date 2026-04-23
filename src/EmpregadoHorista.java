@@ -8,4 +8,8 @@ public class EmpregadoHorista extends Empregado {
         this.totalDeHorasTrabalhadas = totalDeHorasTrabalhadas;
         this.valorDaHoraTrabalhada = valorDaHora;
     }
+
+    public double calcularSalario() {
+        return totalDeHorasTrabalhadas * valorDaHoraTrabalhada;
+    }
 }

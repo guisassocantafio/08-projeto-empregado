@@ -8,4 +8,8 @@ public class EmpregadoComissionado extends Empregado {
         this.comissao = comissao;
     }
 
+    public double calcularSalario() {
+        return totalDeVendas * comissao/100;
+    }
+
 }

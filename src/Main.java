@@ -8,7 +8,7 @@ public class Main {
         empregados[3] = new EmpregadoComissionado(4, "Manoel", 500000, 25);
 
         for (Empregado empregado : empregados) {
-            System.out.println(empregado.matricula + " - " + empregado.nome);
+            System.out.println(empregado.matricula + " - " + empregado.nome + " R$ " + empregado.calcularSalario());
         }
     }
 }
